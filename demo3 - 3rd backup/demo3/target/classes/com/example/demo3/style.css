@@ -1,0 +1,120 @@
+#navContainer {
+    -fx-background-color: #40483d;
+}
+
+#mainContainer {
+    -fx-background-color: #d7d3cc;
+}
+
+#clientListContainer {
+    -fx-background-color: #f1f1f1;
+}
+
+#clientDetailContainer {
+    -fx-background-color: #f1f1f1;
+}
+
+.navButton {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+}
+
+.navButton:hover {
+    -fx-text-fill: #40483d;
+    -fx-cursor: hand;
+    -fx-background-color: #d7d3cc;
+    -fx-background-radius: 15 0 0 15;
+}
+
+#logo {
+    -fx-fill: white;
+}
+
+#clientListLabel,
+#contractHolderLabel,
+#intermentLabel,
+#contactPersonLabel,
+#intermentInputLabel,
+#purchaserLabel,
+#paymentLabel{
+    -fx-text-fill: #5c5c5c;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Poppins";
+}
+
+#searchBar {
+    -fx-background-radius: 20px;
+    -fx-background-color: white;
+    -fx-min-height: 40px;
+}
+
+.details {
+    -fx-font-size: 20px;
+    -fx-font-family: "Poppins";
+    -fx-font-weight: bold;
+    -fx-text-fill: #5c5c5c;
+}
+
+.title {
+    -fx-text-fill: #a7a7a7;
+    -fx-font-family: "Poppins";
+}
+
+#addIntermentBtn,
+#intermentBtn
+{
+    -fx-text-fill: #a7a7a7;
+    -fx-font-size: 20px;
+    -fx-font-family: "Poppins";
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-min-height: 50px;
+}
+
+#intermentInputContainer {
+    -fx-background-color: #f1f1f1;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow( gaussian , rgba(0, 0, 0, 0.5) , 10, 0.0, 0, 4 );
+}
+
+#editContainer{
+    -fx-background-color: #f1f1f1;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow( gaussian , rgba(0, 0, 0, 0.5) , 10, 0.0, 0, 4 );
+}
+
+.inputBox,
+.intermentComboBox {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-font-size: 20px;
+    -fx-min-height: 40px;
+}
+
+.intermentInputTitle {
+    -fx-font-family: "Poppins";
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-text-fill: #a7a7a7;
+}
+
+#clientListView {
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-text-fill: #a7a7a7;
+}
+
+#editMainContainer {
+    -fx-background-color: #40483d;
+}
+
+#editHolderTitle,
+#editIntermentTitle,
+#editContactTitle{
+    -fx-font-size: 30px;
+
+}
+
